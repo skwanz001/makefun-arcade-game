@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: Make the best arcade game (best-arcade-game-20261201-2000) — original arcade game "Orbit Rush": a spark orbiting a dying star, hold to dive for x5 points, release to rise, catch stardust, dodge asteroids, 3 sparks, waves, combos, near-miss bonuses, instant restart. Built with brainstorming + implement + ui-taste + code-review, verified live in headless Chrome.
